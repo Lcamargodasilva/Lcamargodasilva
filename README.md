@@ -6,16 +6,30 @@
   </a>
 </p>
 
-```js
-import Desenvolvedor from "LcamargodaSilva";
+```ts
+import Developer from "Lcamargodasilva";
 
-class SobreMim extends Desenvolvedor {
-  nome = "Lucas Camargo da Silva";
-  idade = 29;
-  local = "Foz do Iguaçu, PR";
+class AboutMe extends Developer {
+  name = "Lucas Camargo da Silva";
+  birthDate = "1995-12-21";
+  location = "Foz do Iguaçu, PR, Brazil";
+  currentFocus = ["Infrastructure", "DevOps", "Cloud", "Automation"];
 }
 
-class Skills extends Desenvolvedor {
-  linguagens = ["HTML", "CSS", "JavaScript", "TypeScript", "Java"];
-  frameworks = ["Angular", "NestJS", "NextJS", "Bootstrap", "Spring"];
+class Skills extends Developer {
+  languages = ["HTML", "CSS", "JavaScript", "TypeScript", "Java"];
+  frameworks = ["Angular", "NestJS", "Next.js", "Bootstrap", "Spring"];
+}
+
+class InfraAndDevOps extends Developer {
+  operatingSystems = ["Linux (Ubuntu)", "WSL"];
+  containers = ["Docker"];
+  ciCd = ["GitHub Actions"];
+  cloud = ["Magalu Cloud"];
+  monitoring = ["Zabbix"];
+  security = ["Fail2Ban", "UFW", "SSH"];
+  databases = ["PostgreSQL", "MySQL", "SQLite"];
+  tools = ["Nginx", "Systemd", "PM2"];
+  backups = ["Restic", "Rclone"];
+  versionControl = ["Git", "GitHub"];
 }
